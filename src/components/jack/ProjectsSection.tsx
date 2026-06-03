@@ -153,9 +153,9 @@ export function ProjectsSection() {
             project={p}
             index={i}
             total={PROJECTS.length}
-            containerRef={containerRef}
           />
         ))}
+
       </div>
     </section>
   );

@@ -48,18 +48,17 @@ function Card({
   project,
   index,
   total,
-  containerRef,
 }: {
   project: Project;
   index: number;
   total: number;
-  containerRef: React.RefObject<HTMLDivElement>;
 }) {
   const targetRef = useRef<HTMLDivElement>(null);
   const { scrollYProgress } = useScroll({
     target: targetRef,
     offset: ["start end", "start start"],
   });
+
   const targetScale = 1 - (total - 1 - index) * 0.03;
   const scale = useTransform(scrollYProgress, [0, 1], [1, targetScale]);
 
